@@ -1,5 +1,5 @@
 {
-  "name": "safedep.io-next",
+  "name": "nextjs-turbopack-mdx",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -22,6 +22,9 @@
     "next-themes": "^0.4.6",
     "react": "19.1.0",
     "react-dom": "19.1.0",
+    "rehype-expressive-code": "^0.41.3",
+    "remark-frontmatter": "^5.0.0",
+    "remark-mdx-frontmatter": "^5.2.0",
     "tailwind-merge": "^3.3.1"
   },
   "devDependencies": {

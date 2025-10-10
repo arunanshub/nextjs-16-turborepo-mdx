@@ -19,7 +19,7 @@ const monaSans = Mona_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "SafeDep",
+  title: "nextjs turbopack mdx",
   description: "",
 };
 
